@@ -10,6 +10,19 @@ OpenStreetMap coverage in japan Web server
  * 本家サイトは[http://surveyor.mydns.jp/coverage/](http://surveyor.mydns.jp/coverage/)ですが、`GitHub Pages`でも見ることができます。  
 [GitHub版](https://yuuhayashi.github.io/coverageWeb)のほうがおすすめです。
 
+ ![index](https://github.com/yuuhayashi/coverageWeb/raw/master/wiki/img/index.png)
+
+![webpage](https://github.com/yuuhayashi/coverageWeb/raw/master/wiki/img/Screenshot.png)
+
+* 国土数値情報の個々のデータに対してマッピング済みかどうかを色分けして示す Webマップ
+
+* マッピング済みかどうかを色分けしたWebマップの背景に'Mapillary'ルートを表示したもの
+
+* 都道府県別のマッピング率
+
+* PostGIS-table へのアクセス方法
+
+* 集計対象にした OSM tag のリストと スコアリングの簡単な説明
 
 
 # Contents
