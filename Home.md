@@ -20,7 +20,46 @@ OpenStreetMap coverage in japan Web server
 * 「国土数値情報」に対するOpenStreetMapのマッピング率を集計して出力しています。（全国／都道府県別）
 * データは定期的に更新されます。更新ごとにブランチを作成して過去のマッピング率を記録しておきます。
 
+| 国土数値情報 | OsmTag |
+| ----------- | ---------- |
+| バス停データ | `highway=bus_stop`<br/>`public_transport=platform` and `bus=yes` |
+| 燃料給油所データ;平成２７年版 | `amenity=fuel` |
+| 郵便局データ;平成２５年度版 | `amenity = postoffice` |
+| 警察署データ（平成24年:2012）<br/>2:警察署<br/>4:交番<br/>5:駐在所<br/>6:派出所 | `amenity = police` |
+
+
 ## フォルダ構成
+
+```
+yuuhayashi/osmCoverageWeb
+┃
+┗━ /coverage
+　　　┃
+　　　┣━ /GML_BUSSTOP
+　　　┃
+　　　┣━ /GML_FUEL
+　　　┃
+　　　┣━ /GML_POLICE
+　　　┃
+　　　┣━ /GML_POSTOFFICE
+　　　┃
+　　　┗━ /tiles　　　　　　　　　　　　　// ベクタタイル
+　　　　　　┣━ 　　　各POI ＆ レベル別　　　　　　　　　　
+　　　　　　┣━ 　　　　　　　０:未マッピング  １:準マッピング済み 2:マッピング済み
+　　　　　　┗━ 
+```
+
+```
+yuuhayashi/osmCoverageWeb
+┗━ /coverage
+　　　┗━ /GML_*
+　　　　　　┣━ P07-15.removed.json.txt   // 廃止データの記録
+　　　　　　┣━ coverage.*.csv       　　　// 都道府県別のマッピング率(CSV形式)
+　　　　　　┣━ coverage.*.json      　　　// 都道府県別のマッピング率(JSON形式)
+　　　　　　┣━ pbfDate.json         　　　// データ日付
+　　　　　　┗━ t_*.csv              　　　// 成果物データテーブル
+```
+
 
 
 # News
