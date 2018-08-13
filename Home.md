@@ -92,6 +92,8 @@ yuuhayashi/osmCoverageWeb
 
 1. 生成された**ベクタタイル**と**統計ファイル**を`GitHub-yuuhayashi/osmCoverageWeb`に push する
 
+![処理概要](https://github.com/yuuhayashi/coverageWeb/blob/master/wiki/img/activity.png)
+
 
 # News
 
