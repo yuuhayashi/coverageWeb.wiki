@@ -74,6 +74,23 @@ yuuhayashi/osmCoverageWeb
 　　　　　　┗━ t_*.csv              　　　// 成果物データテーブル
 ```
 
+## How to build - コンテンツの作成方法
+
+ここでは、これらのコンテンツの作成（生成？）方法の概略を簡単に説明します。  
+
+1. 国土数値情報から目的の`GMLデータ`をダウンロードする
+
+1. ダウンロードした`GMLデータ`の中の XML形式のデータを *ローカルデータベース(HSQLDB)*にインポートする
+
+1. `geofabrik`のサイトから[japan-latest.osm.pbf](http://download.geofabrik.de/asia/japan-latest.osm.pbf)をダウンロード
+
+1. `japan-latest.osm.pbf`を `osm2pgsql` を使って `PostGIS` にインポートする
+
+1. [osmCoverage(自作コマンド)](http://surveyor.mydns.jp/gitbucket/git/yuu/osmCoverage.git)を使って、`GMLデータ`と`japan-latest.osm`とを比較・加工して`PostGIS-GMLデータ`に**マッピング状況**を付加する
+
+1. `tippecanoe`と`mbtiles`を使って、加工された`PostGIS-GMLデータ`から**ベクタタイル**を作成する
+
+1. 生成された**ベクタタイル**と**統計ファイル**を`GitHub-yuuhayashi/osmCoverageWeb`に push する
 
 
 # News
