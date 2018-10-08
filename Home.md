@@ -97,6 +97,9 @@ yuuhayashi/osmCoverageWeb
 
 # News
 
+* 2018-10-08 DISUSEDなPOIを"P07-15.removed.json.txt"に記録する機能がちゃんと動作するようにしました。(FUELのみ)  
+LifeCycleでdisused以降の状態になったPOIはOSMのデータベース上から削除される可能性があるので、そのようなPOIは"P07-15.removed.json.txt"に記録しておきます。次回の実行時には現在のOSMデータベースの状態にかかわらず、"P07-15.removed.json.txt"ファイルに記録されたものは「編集済み」としてカウントします。
+
 * 2018-08-11 SoTM Japan で発表しました。
   [slide PDF](SoTMjp20180810.pdf)
 
