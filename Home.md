@@ -1,14 +1,15 @@
 # coverageWeb
 OpenStreetMap coverage in japan Web server
 このリポジトリは OpenStreetMapの日本でのPOI別マッピング状況を示すデータです。
- [http://surveyor.mydns.jp/coverage/](http://surveyor.mydns.jp/coverage/)
- 
+* [https://yuuhayashi.github.io/coverageWeb](https://yuuhayashi.github.io/coverageWeb)
+* ~~[http://surveyor.mydns.jp/coverage/](http://surveyor.mydns.jp/coverage/)~~
+
 ----------
  
 # Webサイト [POI別マッピング状況](https://yuuhayashi.github.io/coverageWeb) について
 
- * 本家サイトは[http://surveyor.mydns.jp/coverage/](http://surveyor.mydns.jp/coverage/)ですが、`GitHub Pages`でも見ることができます。  
-[GitHub版](https://yuuhayashi.github.io/coverageWeb)のほうがおすすめです。
+ * 本家サイトは「[http://surveyor.mydns.jp/coverage/](http://surveyor.mydns.jp/coverage/)」ですが、`GitHub Pages`へ移項しました。  
+「[GitHub版 https://yuuhayashi.github.io/coverageWeb](https://yuuhayashi.github.io/coverageWeb)」をご利用ください。
 
  ![index](https://github.com/yuuhayashi/coverageWeb/raw/master/wiki/img/index.png)
 
