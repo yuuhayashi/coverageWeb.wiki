@@ -98,6 +98,8 @@ yuuhayashi/osmCoverageWeb
 
 # News
 
+* 2019-02-02  
+リポジトリが肥大化して新たにブランチを切ることができなくなったため、2019-01-21以前のブランチを[osmCoverage2018](https://github.com/yuuhayashi/coverageWeb2018)に分離して、2019-01-28から新たに開始しました。
 * 2018-10-08 DISUSEDなPOIを"P07-15.removed.json.txt"に記録する機能がちゃんと動作するようにしました。(FUELのみ)  
 LifeCycleでdisused以降の状態になったPOIはOSMのデータベース上から削除される可能性があるので、そのようなPOIは"P07-15.removed.json.txt"に記録しておきます。次回の実行時には現在のOSMデータベースの状態にかかわらず、"P07-15.removed.json.txt"ファイルに記録されたものは「編集済み」としてカウントします。
 
@@ -109,3 +111,4 @@ LifeCycleでdisused以降の状態になったPOIはOSMのデータベース上�
 このGitHubのリポジトリは1.0Gbyteを超える予定です。
 
 1.0Gbyteを超えると、このリポジトリを「`yuuhayashi/osmCoverage2018xx`」へリネームし、「`yuuhayashi/osmCoverage`」を新規に作り直す予定です。
+* [osmCoverage2018](https://github.com/yuuhayashi/coverageWeb2018)...[wiki](https://github.com/yuuhayashi/coverageWeb2018/wiki)
